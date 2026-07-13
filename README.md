@@ -2,7 +2,7 @@
 
 minimal paper-white xyphract sddm login screen with red signal accents.
 
-![xyphract sddm](screenshots/xyphract-sddm.png)
+![xyphract sddm](screenshots/xyphract-sddm-kde-store-showcase.png)
 
 ## install
 
